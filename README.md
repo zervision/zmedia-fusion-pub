@@ -137,4 +137,4 @@ zmedia-fusion-pub/
 
 ## 许可
 
-见 [LICENSE](LICENSE)。
+MIT，见 [LICENSE](LICENSE)。Copyright (c) 2026 chenqianwu (Zeroo Vision)。
