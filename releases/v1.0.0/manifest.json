@@ -1,0 +1,81 @@
+{
+  "version": "v1.0.0",
+  "engine_version": "0.7.0",
+  "zms_abi": 5,
+  "git_rev": "8f063d9",
+  "platforms": {
+    "linux-arm32-hisi": {
+      "files": []
+    },
+    "linux-arm64": {
+      "files": []
+    },
+    "linux-x64": {
+      "files": []
+    },
+    "windows-x64": {
+      "files": [
+        {
+          "path": "zbase.dll",
+          "size": 70656,
+          "sha256": "4e96eea0f7b8912faf8116581ecf6f20e405e2517c829be1bbfd174f85ff8949"
+        },
+        {
+          "path": "zmedia-fusion.exe",
+          "size": 23552,
+          "sha256": "6552730f46406fa8e322eb83185d16ddb915a4f0db09bc2a2209a7fb329bdb01"
+        },
+        {
+          "path": "zms.dll",
+          "size": 863744,
+          "sha256": "c923395146be595b4ad89f83893e1f195f02d5319acf9caf2bf4f9431bdc1d42"
+        },
+        {
+          "path": "znet.dll",
+          "size": 895488,
+          "sha256": "6b5a5030fbcd7acb0d54f4aef6398ddeb95fbbab1bc87c7d279373dd3705eba7"
+        },
+        {
+          "path": "conf/adv_config.ini",
+          "size": 6552,
+          "sha256": "5b1e06c1f0fd7a7023be48f25e5a7182f03b92d809a226ba912a074639381666"
+        },
+        {
+          "path": "conf/config.ini",
+          "size": 1713,
+          "sha256": "7fc7f16f5df03455698daa22dccda8b1db07454b1f9f8b0f83e441a89b269f8b"
+        },
+        {
+          "path": "modules/zms_http_play.dll",
+          "size": 45568,
+          "sha256": "809ef9786fad58353f7b3255e9e06b679da87d8494e88f81647eed720480d632"
+        },
+        {
+          "path": "modules/zms_rtmp.dll",
+          "size": 89088,
+          "sha256": "dcc5e16e90d226476a2ce3ef38a55e040f8ea20325a600b115e19ec516fde297"
+        },
+        {
+          "path": "modules/zms_rtsp.dll",
+          "size": 121344,
+          "sha256": "8f2f5e5827ab383d951ef39ec5c3edaa1bf27f7f2e194de66e0b91db745e2646"
+        },
+        {
+          "path": "modules/zms_storage.dll",
+          "size": 1246720,
+          "sha256": "280e79fa64311747c55083be86bbdd9606c04658ffb71517fa54552dbe482340"
+        },
+        {
+          "path": "modules/zms_webapi.dll",
+          "size": 40448,
+          "sha256": "0d001c120b44e9ffb50cc8f03495e9858b1a7f789146b7bb211a094d331344f3"
+        },
+        {
+          "path": "modules/zms_webrtc.dll",
+          "size": 1094144,
+          "sha256": "20379f4fc1a15086fe16ecaf64e92def509e03d20b3f61cc5c301236f866375f"
+        }
+      ]
+    }
+  }
+}
